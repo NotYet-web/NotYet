@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> <meta name="google-site-verification" content="2gpcZGrj4ZJJsyV9Msus9zrcNT9drIMGHbhzZ1YKwiQ" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NotYet- I haven't arrive to my prime yet</title>
+  <meta name="description" content="NotYet: sudaderas, camisetas y pantalones de streetwear limpio. Básicos con carácter, en tiradas cortas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+</head>
+<body>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>DROP 01 — YA DISPONIBLE</span><span>ENVÍO GRATIS +60€</span><span>TIRADAS CORTAS</span><span>NOT YET. PERO CASI.</span>
+      <span>DROP 01 — YA DISPONIBLE</span><span>ENVÍO GRATIS +60€</span><span>TIRADAS CORTAS</span><span>NOT YET. PERO CASI.</span>
+    </div>
+  </div>
+
+  <header class="nav">
+    <a href="#inicio" class="logo">NotYet</a>
+    <nav>
+      <a href="#coleccion">Colección</a>
+      <a href="#marca">La marca</a>
+      <a href="#lista">Newsletter</a>
+      <a href="#" class="cart" id="cartBtn">Carrito (<span id="cartCount">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__text">
+        <p class="tag">DROP 01 / OTOÑO 2026</p>
+        <h1>NotYet<span class="dot">.</span></h1>
+        <p class="hero__sub">I haven't arrive to my prime yet</p>
+        <div class="hero__cta">
+          <a href="#coleccion" class="btn">Ver colección</a>
+          <a href="#marca" class="btn btn--ghost">La marca</a>
+        </div>
+      </div>
+      <div class="lab">
+        <div class="lab__stage" id="labStage">
+          <span class="lab__hint" aria-hidden="true">Toca la tela</span>
+          <button class="lab__patch" id="labPatch" type="button" aria-label="Generar un camuflaje nuevo">
+            <svg viewBox="0 0 300 320" role="img" aria-label="Tela de camuflaje NotYet con bordado">
+              <defs><clipPath id="labClip"><rect x="10" y="10" width="280" height="300" rx="22"/></clipPath></defs>
+              <rect id="labBase" x="0" y="0" width="300" height="320" fill="#f4b3c6" clip-path="url(#labClip)"/>
+              <g class="lab__blobs" id="labBlobs" clip-path="url(#labClip)"></g>
+              <rect x="30" y="30" width="240" height="260" rx="12" fill="none" stroke="#fff" stroke-width="4.5" stroke-dasharray="14 10" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <span class="lab__chip" id="labChip" aria-live="polite">Camo rosa · nº 0001</span>
+        </div>
+        <div class="lab__ctrl" role="group" aria-label="Color del camuflaje">
+          <div class="swatches" id="labSwatches"></div>
+          <button class="btn btn--ghost btn--tiny" id="labShuffle" type="button">Otro camo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLECCIÓN -->
+    <section class="section" id="coleccion">
+      <div class="section__head">
+        <h2>Colección</h2>
+        <div class="filters" role="group" aria-label="Filtrar por categoría">
+          <button class="filter is-active" data-filter="all">Todo</button>
+          <button class="filter" data-filter="sudaderas">Sudaderas</button>
+          <button class="filter" data-filter="camisetas">Camisetas</button>
+          <button class="filter" data-filter="pantalones">Pantalones</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-cat="camisetas" data-extra='[{"s": "img/lookbook-1.jpg", "a": "Camiseta NotYet · Modelo de pie en la calle de noche"}, {"s": "img/lookbook-4.jpg", "a": "Camiseta NotYet · Modelo en el garaje de pie"}, {"s": "img/lookbook-5.jpg", "a": "Camiseta NotYet · Modelo en la calle de noche"}, {"s": "img/lookbook-2.jpg", "a": "Camiseta NotYet · Modelo en el garaje mirando al suelo"}]' data-variants='{"Blanca": {"S": 62039533191502, "M": 62039533224270, "L": 62039533257038, "XL": 62039533289806}, "Rosa": {"S": 62039533322574, "M": 62039533355342, "L": 62039533388110, "XL": 62039533420878}, "Negra": {"S": 62039533453646, "M": 62039533486414, "L": 62039533519182, "XL": 62039533551950}}' data-photo="prenda-1" data-tag="DROP 01" data-desc="Camiseta de corte boxy con el logo NotYet en el pecho y un pequeño Ny en la espalda. Disponible en blanca (logo rosa), rosa y negra (logo blanco)." data-sub="logo NotYet" data-colors='[{"n": "Blanca", "c": "#f4f4f2", "i": ["img/camiseta-delante.jpg", "img/camiseta-detras.jpg"]}, {"n": "Rosa", "c": "#f09ab2", "i": ["img/camiseta-rosa-delante.jpg", "img/camiseta-rosa-detras.jpg"]}, {"n": "Negra", "c": "#1b1b1b", "i": ["img/camiseta-negra-delante.jpg", "img/camiseta-negra-detras.jpg"]}]' data-sizes="S,M,L,XL" data-sections='[{"t": "Detalles", "i": ["Color: blanca", "Corte: boxy, ligeramente corto", "Delante: logo NotYet en el pecho", "Detrás: Ny pequeño, bajo el cuello", "Colección: Drop 01 · tirada corta"]}, {"t": "Tejido y cuidados", "i": ["Tejido: pendiente de confirmar con el taller", "Lavar del revés y a baja temperatura para cuidar la estampación"]}, {"t": "Envíos y devoluciones", "i": ["Envío gratis a partir de 60 €", "Devolución en 14 días desde la recepción"]}]'>
+          <div class="card__img">
+            <img src="img/camiseta-delante.jpg" alt="Camiseta NotYet blanca, vista delantera con el logo NotYet en rosa" width="900" height="1200">
+            <img class="alt" src="img/camiseta-detras.jpg" alt="Camiseta NotYet blanca, vista trasera con el Ny pequeño" width="900" height="1200" loading="lazy">
+            <span class="badge">DROP 01</span>
+          </div>
+          <div class="card__info"><h3>Camiseta NotYet</h3><p>Blanca · logo NotYet</p><strong>19,99 €</strong></div>
+          <button class="btn btn--small add">Añadir</button>
+        </article>
+
+        <article class="card" data-cat="pantalones" data-extra='[{"s": "img/lookbook-1.jpg", "a": "Pantalón NotYet · Modelo de pie en la calle de noche"}, {"s": "img/lookbook-4.jpg", "a": "Pantalón NotYet · Modelo en el garaje de pie"}]' data-variants='{"S": 62039539515726, "M": 62039539548494, "L": 62039539581262, "XL": 62039539614030}' data-photo="prenda-2" data-tag="DROP 01" data-desc="Pantalón negro de corte ancho y tiro alto, liso y sin estampados." data-sub="negro liso" data-sizes="S,M,L,XL" data-sections='[{"t": "Detalles", "i": ["Color: negro", "Corte: ancho (wide leg), tiro alto", "Sin etiquetas visibles en la pretina", "Colección: Drop 01 · tirada corta"]}, {"t": "Tejido y cuidados", "i": ["Tejido: pendiente de confirmar con el taller", "Lavar del revés y a baja temperatura para cuidar el color y el bordado"]}, {"t": "Envíos y devoluciones", "i": ["Envío gratis a partir de 60 €", "Devolución en 14 días desde la recepción"]}]'>
+          <div class="card__img">
+            <img src="img/pantalon-negro-delante.jpg" alt="Pantalón NotYet negro de corte ancho, vista delantera" width="900" height="1200">
+            <span class="badge">DROP 01</span>
+          </div>
+          <div class="card__info"><h3>Pantalón NotYet</h3><p>Negro · corte ancho</p><strong>49,99 €</strong></div>
+          <button class="btn btn--small add">Añadir</button>
+        </article>
+
+        <article class="card" data-cat="sudaderas" data-extra='[{"s": "img/sudadera-modelo-1.jpg", "a": "Sudadera NotYet · Modelo apoyado en la pared en la calle de noche"}, {"s": "img/sudadera-modelo-4.jpg", "a": "Sudadera NotYet · Modelo en el garaje con los brazos cruzados"}, {"s": "img/sudadera-modelo-2.jpg", "a": "Sudadera NotYet · Modelo en el garaje mirando al suelo"}, {"s": "img/sudadera-modelo-5.jpg", "a": "Sudadera NotYet · Modelo en la calle con la mano en la cara"}, {"s": "img/sudadera-modelo-3.jpg", "a": "Sudadera NotYet · Modelo de perfil en la calle"}, {"s": "img/sudadera-modelo-6.jpg", "a": "Sudadera NotYet · Modelo de espaldas en el garaje"}]' data-variants='{"S": 62039544594766, "M": 62039544627534, "L": 62039544660302, "XL": 62039544693070}' data-photo="prenda-3" data-tag="DROP 01" data-desc="Sudadera negra oversize con cremallera y capucha, con el logo NotYet en blanco en el pecho y una etiqueta NotYet dentro de la capucha." data-sizes="S,M,L,XL" data-sections='[{"t": "Detalles", "i": ["Color: negro", "Corte: oversize con cremallera completa y capucha", "Logo NotYet en el pecho, en blanco, y etiqueta NotYet dentro de la capucha", "Bolsillo canguro delantero", "Colección: Drop 01 · tirada corta"]}, {"t": "Tejido y cuidados", "i": ["Tejido: pendiente de confirmar con el taller", "Lavar del revés y a baja temperatura"]}, {"t": "Envíos y devoluciones", "i": ["Envío gratis a partir de 60 €", "Devolución en 14 días desde la recepción"]}]'>
+          <div class="card__img">
+            <img src="img/sudadera-negra-delante.jpg" alt="Sudadera NotYet negra con cremallera, sobre suelo de garaje, logo NotYet blanco en el pecho" width="900" height="1200" loading="lazy">
+            <span class="badge">DROP 01</span>
+          </div>
+          <div class="card__info"><h3>Sudadera NotYet</h3><p>Negra · cremallera</p><strong>59,99 €</strong></div>
+          <button class="btn btn--small add">Añadir</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- MARCA -->
+    <section class="section brand" id="marca">
+      <h2>La marca</h2>
+      <div class="brand__cols">
+        <p class="brand__big">NotYet es para quien no tiene prisa por encajar. Todavía no. Pero casi.</p>
+        <div>
+          <p>Hacemos streetwear limpio: básicos bien cortados, colores suaves y detalles justos. Producimos en tiradas cortas para no sobrar y para que cada pieza se sienta tuya.</p>
+          <ul class="values">
+            <li><strong>01</strong> Cortes relajados y atemporales</li>
+            <li><strong>02</strong> Tejidos suaves y duraderos</li>
+            <li><strong>03</strong> Tiradas cortas, sin excesos</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="section news" id="lista">
+      <h2>Entra en la lista</h2>
+      <p>Acceso anticipado a cada drop. Sin spam, solo ropa.</p>
+      <form id="newsForm" class="news__form">
+        <input type="email" name="email" placeholder="tu@email.com" required aria-label="Tu email" autocomplete="email">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button class="btn" type="submit">Apuntarme</button>
+      </form>
+      <p class="news__msg" id="newsMsg" role="status"></p>
+      <p class="news__legal">Al apuntarte aceptas recibir novedades de NotYet. Puedes darte de baja cuando quieras.</p>
+    </section>
+  </main>
+
+
+  <dialog class="prod" id="prod" aria-labelledby="prodTitle">
+    <button class="prod__close" id="prodClose" type="button" aria-label="Cerrar">&times;</button>
+    <div class="prod__body">
+      <div class="prod__gallery">
+        <div class="prod__main" id="prodMain"><img id="prodImg" alt="">
+          <button class="prod__nav prod__nav--prev" id="prodPrev" type="button" aria-label="Vista anterior">&#8249;</button>
+          <button class="prod__nav prod__nav--next" id="prodNext" type="button" aria-label="Vista siguiente">&#8250;</button>
+        </div>
+        <div class="prod__thumbs" id="prodThumbs"></div>
+      </div>
+      <div class="prod__info">
+        <p class="tag" id="prodTag"></p>
+        <h3 id="prodTitle"></h3>
+        <p class="prod__price" id="prodPrice"></p>
+        <p class="prod__desc" id="prodDesc"></p>
+        <div id="prodColorsWrap" hidden>
+          <p class="prod__label">Color: <span id="prodColorName"></span></p>
+          <div class="sizes" id="prodColors" role="group" aria-label="Color"></div>
+        </div>
+        <div>
+          <p class="prod__label">Talla</p>
+          <div class="sizes" id="prodSizes" role="group" aria-label="Talla"></div>
+        </div>
+        <button class="btn" id="prodAdd" type="button">Añadir al carrito</button>
+        <p class="prod__msg" id="prodMsg" role="status"></p>
+        <div class="prod__sections" id="prodList"></div>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="cart-dlg" id="cart" aria-label="Carrito">
+    <button class="prod__close" id="cartClose" type="button" aria-label="Cerrar carrito">&times;</button>
+    <h2>Tu carrito</h2>
+    <p id="cartEmpty" class="cart__empty">Todavía no has añadido nada.</p>
+    <ul class="cart__list" id="cartList"></ul>
+    <div id="cartFoot" hidden>
+      <div class="cart__total"><span>Total</span><strong id="cartTotal"></strong></div>
+      <p class="cart__ship">Envío gratis a partir de 60 €. Devoluciones en 14 días.</p>
+      <button class="btn" id="cartPay" type="button">Pagar con tarjeta</button>
+      <button class="btn btn--ghost" id="cartKeep" type="button">Seguir comprando</button>
+      <p class="cart__note" id="cartNote" role="status"></p>
+    </div>
+  </dialog>
+
+  <footer class="footer">
+    <a href="#inicio" class="logo">NotYet</a>
+    <div class="footer__links">
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="mailto:hola@notyet.com">hola@notyet.com</a>
+    </div>
+    <small id="visitas" hidden style="display:block;opacity:.7;margin-bottom:.4rem">Visitas: <span id="visitasNum"></span></small>
+    <small>© 2026 NotYet. Todos los derechos reservados.</small>
+  </footer>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
